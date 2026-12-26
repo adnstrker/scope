@@ -34,11 +34,11 @@ Whether you are messaging one person, catching up in a group chat or talking wit
 
 Have direct conversations with other people in a focused chat experience. Private messaging is one of the central parts of SCOPE, giving users a straightforward place to share messages and keep conversations going.
 
-### Group chats
+### Group chats(coming soon)
 
 Bring multiple people into one conversation. Group chats make it easier to coordinate with friends, keep a shared discussion in one place and stay connected without splitting the conversation across several direct messages.
 
-### Voice calls
+### Voice calls(coming soon)
 
 Move from text to live conversation when a message is not enough. SCOPE includes a voice-call experience designed for conversations with multiple participants, with call controls arranged for quick access.
 
